@@ -34,7 +34,7 @@ jobs:
           popd
       
       - name: Login to Azure
-        uses: azure/login@v2
+        uses: azure/login@v3
         with:
           client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_84781F9A6BE14B81ADED00A28FBFEC50 }}
           tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_93DB68918A55456D84443557B291EE97 }}
